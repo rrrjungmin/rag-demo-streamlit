@@ -12,7 +12,7 @@ from openai import OpenAI
 load_dotenv()
 
 EMBED_MODEL_NAME = "jhgan/ko-sroberta-multitask"
-PERSIST_DIR = "D:/jungmin_workspace/rag-demo/mychroma"
+PERSIST_DIR = "./mychroma"
 COLLECTION_NAME = "HYWU-RuleDocuments"
 DEFAULT_TOP_K = 3
 LLM_MODEL = "gpt-5.5"
